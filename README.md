@@ -43,3 +43,5 @@ See `docs/ADDITIONAL_FIXES_2026-11-27.md`, `docs/FINAL_SUBMISSION_AUDIT.md`, `do
 
 ## Additional bounded-termination variant (2026-11-27)
 `path-a-bounded` is a separate simulator policy with a hard lifetime cap: a process is eligible only while its total victimization count is below `victim_cap`; on its cap-th victimization it is terminated and releases its resources. Therefore, within this simulator, each process is victimized at most C times. This is a bounded-abort trade-off, not starvation freedom for surviving jobs and not a database-engine implementation. It may sacrifice a process to make progress. The older `path-a` and `path-a-strict` policies retain their distinct emergency/strict semantics.
+## Repository Maintainer
+Rafia Rehan
