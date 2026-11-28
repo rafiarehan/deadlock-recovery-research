@@ -1,3 +1,5 @@
+> Historical note: This document describes the intermediate 13-policy, 2,808-run experiment. It is superseded by the latest 14-policy, 3,024-run dataset.
+
 # Additional checklist work — 2026-11-27
 
 ## Implemented in this update

@@ -18,7 +18,7 @@ Mean outcomes from this synthetic run:
 The lower wasted-work result for `path-a-bounded` must be interpreted alongside its mean 2.15 terminated processes per run. It does not establish a superior practical policy. `wait-die-proxy` remains a heuristic proxy, not a faithful wait-die implementation. All results are synthetic and exploratory; cluster count is 72 but only 3 seeds per cluster.
 
 ## Still not completed / cannot be truthfully claimed
-1. Real PostgreSQL/InnoDB integration of the victim-selection policy; the current PostgreSQL harness only tests database deadlock detection and was not run here.
+1. Real PostgreSQL/InnoDB integration of the victim-selection policy remains pending; the PostgreSQL 16 engine harness was executed and validates database deadlock detection and rollback/commit only.
 2. TPC-C and skewed key-value workloads on a real engine.
 3. Faithful wound-wait, wait-die, SQL Server, InnoDB, and prior-[5] implementations.
 4. Full factorial coverage of simultaneous independent deadlocks and resource instances 4; the current simulator is not an engine-faithful concurrency benchmark.
@@ -26,4 +26,4 @@ The lower wasted-work result for `path-a-bounded` must be interpreted alongside 
 6. A general starvation-freedom theorem. The new proof covers a per-process lifetime victimization bound and a conditional fixed-cycle argument only; termination can harm high-priority and ordinary processes.
 7. Full manuscript merge, one-third literature review reduction, page-one contribution rewrite, results/abstract/conclusion consistency, and DOI/reference verification.
 
-**Verdict: NOT Q1 SUBMISSION READY.** The current environment lacks a PostgreSQL server/container runtime and cannot execute real-engine validation. No real database performance claims are made.
+**Verdict: NOT Q1 SUBMISSION READY.** The PostgreSQL 16 engine validation was executed successfully, but custom-policy integration and real database performance evaluation remain incomplete. No real database policy-performance claims are made.

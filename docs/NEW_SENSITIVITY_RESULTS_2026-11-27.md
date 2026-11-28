@@ -1,3 +1,5 @@
+> Historical note: This report describes the earlier 11-policy, 2,376-run experiment. It is superseded by the latest 14-policy, 3,024-run dataset in FINAL_CHECKLIST_STATUS_2026-11-27.md.
+
 # New sensitivity-grid results (2026-11-27)
 
 **Classification:** exploratory synthetic simulator results; not confirmatory, not real database evidence.
